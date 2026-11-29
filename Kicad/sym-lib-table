@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Paikorea")(type "KiCad")(uri "${KIPRJMOD}/Paikorea.kicad_sym")(options "")(descr "Paikorea symbols"))
+)

@@ -625,7 +625,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "참조"
+      "sort_field": "\ucc38\uc870"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -680,7 +680,15 @@
   "sheets": [
     [
       "333bdadb-adb3-42ce-b922-da256c82dda9",
-      "Paikorea"
+      "Root"
+    ],
+    [
+      "91096f20-c6b6-5582-98e7-f82f2329ebc9",
+      "Right"
+    ],
+    [
+      "f7190e26-3aaa-5dd9-a432-0f5e5e56884a",
+      "Left"
     ]
   ],
   "text_variables": {},

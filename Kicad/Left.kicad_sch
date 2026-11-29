@@ -1,0 +1,8630 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "46e21cb4-4393-5c8f-b2dc-055a5d1ad686")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Connector:Conn_01x06_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x06_Socket"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x06, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x06_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "DreaM117er_Library:DS_1N4148_SMD"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4148_SMD"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "DreaM117er-keebLibrary:D_SOD-123"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DS_1N4148_SMD_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 0.635 1.27) (xy 0.635 -1.27) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DS_1N4148_SMD_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.175 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0 0)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Paikorea:PJ-320D"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PJ-320D"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "C431535:AUDIO-SMD_PJ-320D-1"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "SHOU HAN(首韩)"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PJ-320D"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C431535"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Audio Connectors"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PJ-320D_0_1"
+				(rectangle
+					(start -8.38 0)
+					(end -6.86 -4.57)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54) (xy -7.62 2.54) (xy -7.62 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54) (xy -2.03 -2.54) (xy -2.54 -1.52) (xy -3.05 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -5.08) (xy -3.3 -5.08) (xy -3.81 -4.06) (xy -4.32 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.56 0) (xy -0.76 0) (xy -1.27 -1.02) (xy -1.78 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 2.54 180)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -2.54 180)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Paikorea:RP2040_Zero"
+			(pin_names
+				(offset 0.635)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U1"
+				(at -9.525 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "RP2040-Zero"
+				(at 13.97 17.145 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Paikorea:RP2040_Zero_UpsideDown"
+				(at 23.495 -1.905 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 7.62 0.635 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Waveshare RP2040-Zero, mounted upside-down (U1 on F, U2 on B)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RP2040_Zero_0_1"
+				(rectangle
+					(start -12.065 12.065)
+					(end 12.065 -12.065)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RP2040_Zero_1_1"
+				(pin passive line
+					(at -15.875 7.62 0)
+					(length 3.81)
+					(name "GP0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.875 5.08 0)
+					(length 3.81)
+					(name "GP1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.875 2.54 0)
+					(length 3.81)
+					(name "GP2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.875 0 0)
+					(length 3.81)
+					(name "GP3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.875 -2.54 0)
+					(length 3.81)
+					(name "GP4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.875 -5.08 0)
+					(length 3.81)
+					(name "GP5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -15.875 90)
+					(length 3.81)
+					(name "GP6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -15.875 90)
+					(length 3.81)
+					(name "GP7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -15.875 90)
+					(length 3.81)
+					(name "GP8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -2.54 -15.875 90)
+					(length 3.81)
+					(name "GP9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -15.875 90)
+					(length 3.81)
+					(name "GP10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -15.875 90)
+					(length 3.81)
+					(name "GP11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -15.875 90)
+					(length 3.81)
+					(name "GP12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 -10.16 180)
+					(length 3.81)
+					(name "GP13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 -7.62 180)
+					(length 3.81)
+					(name "GP14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 -5.08 180)
+					(length 3.81)
+					(name "GP15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 -2.54 180)
+					(length 3.81)
+					(name "GP26"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 0 180)
+					(length 3.81)
+					(name "GP27"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.875 2.54 180)
+					(length 3.81)
+					(name "GP28"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.795 15.875 270)
+					(length 3.81)
+					(name "GP29"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 8.255 15.875 270)
+					(length 3.81)
+					(name "3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.905 15.875 270)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.715 15.875 270)
+					(length 3.81)
+					(name "5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_Push"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SW_Push"
+				(at 0 -1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Push button switch, generic, two pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch normally-open pushbutton push-button"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Push_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+3V3"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+3V3\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+3V3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5V"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "+5V"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 298.45 95.885)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "407b6b03-5bd1-5c86-9f21-cab4d7fe9b90")
+	)
+	(junction
+		(at 311.785 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1e7d7258-f0e4-559a-be19-ec0603a0e1f2")
+	)
+	(junction
+		(at 338.455 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ee06e5e0-9b7a-5f85-a508-9367a7a57d8b")
+	)
+	(junction
+		(at 311.785 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ef89c1b-a0ae-54a2-a918-5763cf3c0c31")
+	)
+	(junction
+		(at 298.45 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36c455d4-5b38-5735-bc6c-735e4ec248fe")
+	)
+	(junction
+		(at 325.12 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ad61ecac-7154-5f35-a65d-5f1453b0b5d1")
+	)
+	(junction
+		(at 328.295 52.705)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54aef73a-96b3-5346-b0d2-578575fe99ac")
+	)
+	(junction
+		(at 298.45 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2437a6f1-3c34-573e-9383-65054b499255")
+	)
+	(junction
+		(at 338.455 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a013b80e-9af5-5ad2-ad66-5ac9b34ad586")
+	)
+	(junction
+		(at 341.63 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c84b2574-723f-5533-b747-cf57979a1cdf")
+	)
+	(junction
+		(at 314.96 76.835)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2e7dcf3-6423-593d-a576-ffd2c8e4a905")
+	)
+	(junction
+		(at 298.45 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3073d8b1-c28f-50c1-b6c2-5ee28a62ec73")
+	)
+	(junction
+		(at 325.12 95.885)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8cb76222-5216-5889-8042-86946255e0d6")
+	)
+	(junction
+		(at 325.12 59.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "936bf9ea-6ad2-590c-8a60-fa1dce0232f5")
+	)
+	(junction
+		(at 311.785 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "47280f3d-9f8a-55dd-b977-68b3388fcdbe")
+	)
+	(junction
+		(at 301.625 52.705)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "687ad769-39a0-5ee1-9549-5e5ebcddda47")
+	)
+	(junction
+		(at 338.455 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f8ac8f88-ec8f-570e-b701-ff00a042240d")
+	)
+	(junction
+		(at 325.12 71.755)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60845612-b2de-5e3d-a790-088ff1edab07")
+	)
+	(junction
+		(at 301.625 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c66bb41-7bb8-5b8b-b346-231d32c57dc4")
+	)
+	(junction
+		(at 341.63 52.705)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1759019c-af8f-5bc9-b673-7a2198c7e8d5")
+	)
+	(junction
+		(at 339.09 95.885)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9c48d44a-796a-5e53-a554-bf1c6e5d8e32")
+	)
+	(junction
+		(at 328.295 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd269655-5e4d-5430-a386-6eafdc58ca43")
+	)
+	(junction
+		(at 288.29 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2d825fb-1e80-5a2d-9d0a-08350c56a5fd")
+	)
+	(junction
+		(at 288.29 52.705)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8aaaeba1-fbd6-5fdb-846e-433411d66a7f")
+	)
+	(junction
+		(at 314.96 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "033fad54-8b99-5f03-9222-70b251132d3e")
+	)
+	(junction
+		(at 314.96 52.705)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "407acd85-cdd5-5ae0-a674-e0a9dd7b7ce9")
+	)
+	(junction
+		(at 328.295 76.8119)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44991212-3147-5448-bd7b-4f834620c0c7")
+	)
+	(junction
+		(at 341.63 76.835)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "afafffb9-16cc-5b54-8492-89bd50a7dec9")
+	)
+	(junction
+		(at 288.29 76.835)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2c4b5d3-be62-530b-a784-18521809758b")
+	)
+	(no_connect
+		(at 83.185 140.97)
+		(uuid "9105c5af-e9bb-5d5c-acaa-dce6aa7312e5")
+	)
+	(no_connect
+		(at 142.875 133.35)
+		(uuid "8aa5d9d1-1240-59ba-85fe-a75a75d9d103")
+	)
+	(no_connect
+		(at 132.08 151.765)
+		(uuid "bb65268c-2519-5709-a914-67e68fb2d35b")
+	)
+	(no_connect
+		(at 72.39 151.765)
+		(uuid "eae203fe-cffa-5087-9fa0-4b3e728d3a66")
+	)
+	(no_connect
+		(at 54.61 192.405)
+		(uuid "31a4682b-e7bb-5bc9-8d53-4868efae44f0")
+	)
+	(no_connect
+		(at 232.41 106.68)
+		(uuid "f1d3ddd0-236b-56f7-bd9f-29f505e1d65e")
+	)
+	(no_connect
+		(at 78.105 120.015)
+		(uuid "4d19887f-9f23-5693-81fd-05b378b566ec")
+	)
+	(no_connect
+		(at 83.185 135.89)
+		(uuid "1138e4a8-97c4-5aaa-8911-8462372f27d4")
+	)
+	(no_connect
+		(at 142.875 138.43)
+		(uuid "e71624a4-bb74-5368-ab53-03c385e6e3fa")
+	)
+	(no_connect
+		(at 83.185 143.51)
+		(uuid "e4de9e01-0b58-56fe-b33b-0e67a3b4f01f")
+	)
+	(no_connect
+		(at 137.795 120.015)
+		(uuid "67fbdb26-6377-5996-8ff9-85ae832e3474")
+	)
+	(no_connect
+		(at 54.61 189.865)
+		(uuid "07a9a683-3330-53df-a065-3cfcdb9ab3ff")
+	)
+	(no_connect
+		(at 142.875 146.05)
+		(uuid "ab2ae635-ce4e-5ad4-8b0c-385131d07662")
+	)
+	(no_connect
+		(at 232.41 128.27)
+		(uuid "dfdc92cf-bccf-5312-aeb1-1d0f94bf266c")
+	)
+	(no_connect
+		(at 142.875 135.89)
+		(uuid "3b0ae3ed-10d3-5abd-a899-89d5830bcc48")
+	)
+	(no_connect
+		(at 124.46 151.765)
+		(uuid "77783b65-3de6-57c9-8118-37edb2acb999")
+	)
+	(no_connect
+		(at 142.875 140.97)
+		(uuid "802cc943-7a97-5893-9cb3-c6dedeaa3169")
+	)
+	(no_connect
+		(at 83.185 146.05)
+		(uuid "5b61ab95-cbed-58b9-9233-2c19d353cbe6")
+	)
+	(no_connect
+		(at 83.185 133.35)
+		(uuid "9453211d-6968-5a9c-bb87-f95096553c17")
+	)
+	(no_connect
+		(at 121.92 151.765)
+		(uuid "f8fb8f5f-1bed-5091-a179-01dde5f76dca")
+	)
+	(no_connect
+		(at 142.875 143.51)
+		(uuid "1931ba4b-996d-5531-b65a-b6e0e797f679")
+	)
+	(no_connect
+		(at 83.185 138.43)
+		(uuid "941caecb-cb67-5290-aa54-8b95e54b1899")
+	)
+	(wire
+		(pts
+			(xy 314.96 52.705) (xy 314.96 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71fce320-abca-51d8-8c0d-e4bd08728310")
+	)
+	(wire
+		(pts
+			(xy 328.295 76.8119) (xy 328.295 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bbe59ba-0412-5708-b01c-b750c31cf0f7")
+	)
+	(wire
+		(pts
+			(xy 298.45 95.885) (xy 325.12 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e49f1877-77d7-5286-8106-59f3d92a9e5a")
+	)
+	(wire
+		(pts
+			(xy 298.45 59.69) (xy 311.785 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f184b968-0a1a-587d-a712-03bcebb8696f")
+	)
+	(wire
+		(pts
+			(xy 341.63 52.705) (xy 341.63 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a8a85f5-22a3-5997-9e49-74758745fe00")
+	)
+	(wire
+		(pts
+			(xy 341.63 76.835) (xy 341.63 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01c3424b-d4bd-514c-b578-31b7f353fc7f")
+	)
+	(wire
+		(pts
+			(xy 273.05 83.82) (xy 298.45 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a15d1f82-982d-502b-a732-55d8d7a30712")
+	)
+	(wire
+		(pts
+			(xy 301.625 64.77) (xy 301.625 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0f2b2f3-b4b7-5c7f-a954-9ce15615019e")
+	)
+	(wire
+		(pts
+			(xy 325.12 83.82) (xy 338.455 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10fadb73-cd09-5347-a63f-db9bbb36adfe")
+	)
+	(wire
+		(pts
+			(xy 311.785 71.755) (xy 298.45 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1924a3e-3020-5236-85e9-263eac263e26")
+	)
+	(wire
+		(pts
+			(xy 328.93 76.8119) (xy 328.295 76.8119)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc8659ac-6861-59ba-98cd-381e082889ab")
+	)
+	(wire
+		(pts
+			(xy 288.29 52.705) (xy 288.29 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55b75d49-a7e6-5cf8-a427-cd9b46bc07b8")
+	)
+	(wire
+		(pts
+			(xy 288.29 76.835) (xy 288.29 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a343c13-94ca-5aa2-8dbc-237f999b28a6")
+	)
+	(wire
+		(pts
+			(xy 325.12 71.755) (xy 311.785 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1cf426e3-1859-58de-b9ba-9975bf7c06ce")
+	)
+	(wire
+		(pts
+			(xy 328.295 52.705) (xy 328.295 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bab2cbf-e3e4-5839-ab39-361b828f309f")
+	)
+	(wire
+		(pts
+			(xy 288.29 64.77) (xy 288.29 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a572b1f9-bb7c-50ea-934d-f15e18ac2636")
+	)
+	(wire
+		(pts
+			(xy 288.29 46.99) (xy 288.29 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "52923ee0-bad6-5388-8c83-10a0d98a4802")
+	)
+	(wire
+		(pts
+			(xy 314.96 64.77) (xy 314.96 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8bdce0c-0f7c-5734-b980-b589ed67be1f")
+	)
+	(wire
+		(pts
+			(xy 314.96 46.99) (xy 314.96 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2df220f6-4125-552a-83ef-a843cdce2079")
+	)
+	(wire
+		(pts
+			(xy 328.295 64.77) (xy 328.295 76.8119)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c531e52-9749-5146-bfc2-2331bbb5fde8")
+	)
+	(wire
+		(pts
+			(xy 273.05 59.69) (xy 298.45 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5689cf00-c414-5d80-9907-ffb5a9d40977")
+	)
+	(wire
+		(pts
+			(xy 338.455 71.755) (xy 325.12 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e41fcf92-a660-58ae-bb7d-03cabd1ee56e")
+	)
+	(wire
+		(pts
+			(xy 314.96 76.835) (xy 314.96 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c22d1f3-392c-5b65-97d7-668634ab3d49")
+	)
+	(wire
+		(pts
+			(xy 301.625 52.705) (xy 301.625 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f43f8381-e281-5670-8540-baf0ee6e6c16")
+	)
+	(wire
+		(pts
+			(xy 338.455 59.69) (xy 351.79 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2bdefb-e9d8-53ab-b93b-ee85f71bad55")
+	)
+	(wire
+		(pts
+			(xy 325.12 59.69) (xy 338.455 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e38df6b-5922-5f3d-aef6-aeee1e55636f")
+	)
+	(wire
+		(pts
+			(xy 311.785 59.69) (xy 325.12 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cee1a018-8220-5fff-a9f0-71786ca2a1d0")
+	)
+	(wire
+		(pts
+			(xy 273.05 71.755) (xy 298.45 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b75c3a94-e2d3-52b1-b03f-038a278bcdeb")
+	)
+	(wire
+		(pts
+			(xy 298.45 83.82) (xy 311.785 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "482c0f82-6fdc-54c7-9f8f-6ee58de3e80d")
+	)
+	(wire
+		(pts
+			(xy 328.93 88.9) (xy 328.93 76.8119)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ec134af-ee72-50b8-8dbe-c7c33a4735e9")
+	)
+	(wire
+		(pts
+			(xy 339.09 95.885) (xy 351.79 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3afafaf-7e0f-53a5-bee2-24fd4c0e1f2f")
+	)
+	(wire
+		(pts
+			(xy 341.63 46.99) (xy 341.63 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f292f99d-a583-529d-93b9-20f4058c6434")
+	)
+	(wire
+		(pts
+			(xy 351.79 71.755) (xy 338.455 71.755)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cf8d1b5-360c-5b9b-97b4-789d7f3a93f6")
+	)
+	(wire
+		(pts
+			(xy 273.05 95.885) (xy 298.45 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b0b8cb4-736a-5705-aee4-f56d22dfb7aa")
+	)
+	(wire
+		(pts
+			(xy 301.625 46.99) (xy 301.625 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9fae628-a3c5-53b5-8d67-09cac1ee1334")
+	)
+	(wire
+		(pts
+			(xy 311.785 83.82) (xy 325.12 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6de4eda3-ac9b-5604-bde0-37cca7a0b277")
+	)
+	(wire
+		(pts
+			(xy 341.63 64.77) (xy 341.63 76.835)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7be6a32-875c-54f9-b746-6ecbd32b6535")
+	)
+	(wire
+		(pts
+			(xy 325.12 95.885) (xy 339.09 95.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a53dda7-e62a-56ef-a029-ab48e0713579")
+	)
+	(wire
+		(pts
+			(xy 328.295 46.99) (xy 328.295 52.705)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b58ba5e2-2986-5a8f-be58-085bd5f53988")
+	)
+	(wire
+		(pts
+			(xy 338.455 83.82) (xy 351.79 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a6188e1-435f-5d73-bb34-72aab78905c4")
+	)
+	(global_label "L_row2"
+		(shape input)
+		(at 273.05 83.82 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "85360632-27de-59e1-b4ec-8651af129150")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.669 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col5"
+		(shape input)
+		(at 111.125 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3df605ec-8690-57c8-9bcc-e722a75844ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col1"
+		(shape input)
+		(at 288.29 46.99 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "935b52de-bab4-579a-b663-c5a7e776e310")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 288.29 39.9719 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_row2"
+		(shape input)
+		(at 59.69 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6b7ca7ee-a1fa-54ac-bed3-9a2166da142d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.69 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_SCL"
+		(shape input)
+		(at 54.61 182.245 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5b4848b9-2258-51ca-b300-cb5db536595f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.1172 182.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col2"
+		(shape input)
+		(at 111.125 135.89 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7cb44fb9-ea7f-544f-a2b6-e9c45b888a26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_Data"
+		(shape input)
+		(at 69.85 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "559ef919-b7fe-5b14-bf95-006829c9d6da")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 69.85 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col5"
+		(shape input)
+		(at 341.63 46.99 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f7cdd6d-789b-530b-b855-8921696e709e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 341.63 39.9719 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_row1"
+		(shape input)
+		(at 273.05 71.755 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87f91c8e-befe-530a-beab-8ef06981e013")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.669 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_Data"
+		(shape input)
+		(at 129.54 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "09824a55-c908-5fcd-b17b-d2fb0eb2a085")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.54 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col2"
+		(shape input)
+		(at 51.435 135.89 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f1e01583-1d4c-513d-8980-e8b996c76849")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col4"
+		(shape input)
+		(at 328.295 46.99 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3bfd6fb1-8d43-5dee-9d46-db7853b383ae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 328.295 39.9719 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_col5"
+		(shape input)
+		(at 51.435 128.27 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ecd1738b-6fe4-5f3a-812d-775765bcfd31")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col3"
+		(shape input)
+		(at 51.435 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "45ae393d-7afe-59eb-89be-2e6e82aed69c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_SDA"
+		(shape input)
+		(at 62.23 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2fa88a08-fc33-5602-8a33-158ab5c94d0c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.23 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col1"
+		(shape input)
+		(at 111.125 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "39f873b3-ed6d-540f-a66a-203937e5e623")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row3"
+		(shape input)
+		(at 67.31 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0640e9d7-81b1-5dc0-a89d-52afb7e06577")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.31 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row0"
+		(shape input)
+		(at 111.125 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cba0ceb-0cdb-5472-ae3d-2b46230a73fd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row0"
+		(shape input)
+		(at 273.05 59.69 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3d92ed28-d3e0-51e3-8e92-07d289031ace")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.669 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col4"
+		(shape input)
+		(at 51.435 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "17714d91-3127-59f2-9002-4459fbb68bce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col2"
+		(shape input)
+		(at 301.625 46.99 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a2fa355b-e3da-5c34-a45d-cc8fdf125b0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 301.625 39.9719 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_col1"
+		(shape input)
+		(at 51.435 138.43 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aeb7311e-74a7-556e-b31e-4bac081ae455")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col4"
+		(shape input)
+		(at 111.125 130.81 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2ae77644-309e-5b20-8025-8bc40e65b923")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_SCL"
+		(shape input)
+		(at 64.77 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6de0e9c8-00ee-59db-a62d-5443874a93a5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 64.77 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row3"
+		(shape input)
+		(at 273.05 95.885 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aa1b029a-8f00-5aea-a422-de4a429f921d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.669 95.885 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col3"
+		(shape input)
+		(at 314.96 46.99 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a836bc7f-5424-5928-a187-b762d440d326")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 39.9719 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_Data"
+		(shape input)
+		(at 232.41 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8756b79c-13b0-57e2-bba6-8277277b35d4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 239.6095 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_Data"
+		(shape input)
+		(at 232.41 109.22 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ca7e04df-6c50-5a6f-a5cc-2e4bf433a8eb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 239.6095 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "L_row0"
+		(shape input)
+		(at 51.435 140.97 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "294bb889-ad8a-57ec-abd4-064616231a87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 51.435 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row1"
+		(shape input)
+		(at 57.15 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a56227db-f9b6-5631-956e-ca87556ee100")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 57.15 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_col3"
+		(shape input)
+		(at 111.125 133.35 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e1e80bd-c60c-56ad-b59d-ad819851f021")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 111.125 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row3"
+		(shape input)
+		(at 127 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8654cf9d-9eea-5441-8535-3187e1bfb484")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row2"
+		(shape input)
+		(at 119.38 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "beac85aa-b1f2-5bfd-8d23-a9a31489fc05")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.38 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_row1"
+		(shape input)
+		(at 116.84 151.765 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ad062f61-1e9f-5eae-a562-94575e94039c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 116.84 151.765 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "L_SDA"
+		(shape input)
+		(at 54.61 179.705 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a159454-8b2e-5ef2-9548-3be9b99b296e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.0567 179.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 325.12 67.945 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6f6ede5-7baa-51de-930e-a56557231185")
+		(property "Reference" "D111"
+			(at 321.31 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 327.025 69.5325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 330.2 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 325.12 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 325.12 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5c413d3-e748-5aed-a1ff-e858ddf024e5")
+		)
+		(pin "2"
+			(uuid "3af3da6f-a2c9-5e6a-a14b-d367406cab13")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 311.785 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18d0d966-69eb-5f8c-88c4-0d8d717c5906")
+		(property "Reference" "D107"
+			(at 307.975 55.245 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 313.69 57.4675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 316.865 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.785 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 311.785 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 311.785 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df899cb4-3536-561c-929a-0541724d5b36")
+		)
+		(pin "2"
+			(uuid "5f08f4b6-7ff9-594a-89dc-48cb63d0382b")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 320.04 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0c1f83e6-bced-551e-ab1f-2237f35b4d54")
+		(property "Reference" "K113"
+			(at 317.5 85.725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 320.04 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 320.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "60c7f0e4-e1d5-508f-9279-e1c9d78169ea")
+		)
+		(pin "2"
+			(uuid "fd613af0-0113-522d-8be9-7844f623fdfa")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 351.79 92.075 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "276dea8f-514d-537b-b9a6-fa8a1708c410")
+		(property "Reference" "D121"
+			(at 347.98 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 353.695 93.6625 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 356.87 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 351.79 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fcad6f22-7699-5d57-aadd-59c7e00ecfaa")
+		)
+		(pin "2"
+			(uuid "8d1e05b7-6a96-5d90-b38b-9a2c64a17abc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 293.37 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "46e73e2a-1948-593e-abb5-c4e1fdfe7203")
+		(property "Reference" "K122"
+			(at 290.83 85.725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 293.37 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 293.37 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fe7d07d1-feb3-531a-a4cb-660722395a65")
+		)
+		(pin "2"
+			(uuid "0c34c4cf-7e21-5e37-aaf1-311e879e1aec")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 232.41 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93f86818-2d63-5831-aa54-b444a34bd401")
+		(property "Reference" "#PWR137"
+			(at 228.6 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 237.49 104.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1467a08-90af-50ed-a729-fb4f59ecb69f")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR137")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 346.71 76.835 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "15f4c616-3261-562e-a2b7-b8ddcfac9836")
+		(property "Reference" "K120"
+			(at 344.17 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 346.71 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 346.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e3ce1981-23aa-5faa-a83e-e0bc2b126582")
+		)
+		(pin "2"
+			(uuid "543cc655-ce41-5757-b80f-f921bd6c9ba3")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Paikorea:PJ-320D")
+		(at 224.79 125.73 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "73c0c59e-6829-56f0-9cf4-54d1acb50f23")
+		(property "Reference" "J104"
+			(at 222.38 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 222.38 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:AUDIO-SMD_PJ-320D-1"
+			(at 224.79 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+			(at 224.79 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+			(at 224.79 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SHOU HAN(首韩)"
+			(at 224.79 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PJ-320D"
+			(at 224.79 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C431535"
+			(at 224.79 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e7f8654-c3b7-5cdb-ada2-9178df0b9f5d")
+		)
+		(pin "3"
+			(uuid "5faf3a49-74ec-52d3-a373-bd0d75a9671f")
+		)
+		(pin "4"
+			(uuid "89d00a35-ff52-5a5d-b183-7dda3eb410cc")
+		)
+		(pin "2"
+			(uuid "2d785bcb-f959-5532-9287-cbd7b3508115")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "J104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 298.45 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd48cd19-add8-550f-8ce6-1295cda253e2")
+		(property "Reference" "D104"
+			(at 294.64 55.245 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 300.355 57.4675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 303.53 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 298.45 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5d01ad11-6663-5032-9811-30712b765f1c")
+		)
+		(pin "2"
+			(uuid "9736841e-d2ea-5013-aec9-36c3c653a6c5")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 346.71 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "892d3a8c-f6a5-50f8-8d99-ebf40535be93")
+		(property "Reference" "K121"
+			(at 344.17 85.725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 346.71 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 346.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b7e9bed-abd5-5e9a-a7fc-b9afccdea3c5")
+		)
+		(pin "2"
+			(uuid "def37719-c0dc-58ae-b525-75a8993ef90c")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K121")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 232.41 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b0e6fc64-ac10-55d1-9312-045ced9d20ee")
+		(property "Reference" "#PWR136"
+			(at 238.76 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.585 101.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f0041c3a-f716-50af-abd5-fdd40c16563c")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR136")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 333.375 76.835 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7311d90-a10d-565c-8fb8-80f31780ebd5")
+		(property "Reference" "K116"
+			(at 330.835 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 333.375 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 333.375 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 333.375 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 333.375 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6938d73e-866c-559e-a46d-75978e66ec76")
+		)
+		(pin "2"
+			(uuid "5dabfcb5-2978-5b42-b165-7144bcb45801")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 317.5 139.065 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57169a15-2acb-5898-b10a-f4b15ad8dbd6")
+		(property "Reference" "N106"
+			(at 320.675 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.2mm"
+			(at 320.675 140.335 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:MAC8_TH0816-XX-M2-NPTHhole"
+			(at 317.5 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 139.065 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "N106")
+					(unit 1)
+				)
+			)
+			(project "body"
+				(path "/343226b5-a3a9-4fb6-9e9d-34c52018e75a"
+					(reference "N6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 325.12 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eaaf6951-1839-543e-a0cd-3938ce1c32a1")
+		(property "Reference" "D112"
+			(at 321.31 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 327.025 81.5975 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 330.2 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 325.12 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 325.12 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82d249fb-eb65-59ad-a040-f51cfaa60faa")
+		)
+		(pin "2"
+			(uuid "afb867cd-5f49-5de2-8521-70b124f06c78")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 306.705 76.835 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0e1eb32-4608-5fe5-a506-315ab8883d6c")
+		(property "Reference" "K109"
+			(at 304.165 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 306.705 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 306.705 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.705 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 306.705 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9572bd29-2ce8-5314-b67c-4a1c6465a4de")
+		)
+		(pin "2"
+			(uuid "99ebedda-4a65-5fd7-ae54-f5dffc3e3462")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 338.455 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f4bb02f8-a386-5aa7-a4ac-426ada2bf8b6")
+		(property "Reference" "D114"
+			(at 334.645 55.245 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 340.36 57.4675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 343.535 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 338.455 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 338.455 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 338.455 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be9f13ba-efb0-5a1e-8155-7544b56f2d38")
+		)
+		(pin "2"
+			(uuid "54fd22ff-2053-51ee-bb4d-b8ea93dfd845")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 346.71 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "89470b83-7cc6-5f2a-b0a3-221e007d48d3")
+		(property "Reference" "K119"
+			(at 344.17 61.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 346.71 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 346.71 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4271f70e-0607-5374-a9dc-5124c81db42a")
+		)
+		(pin "2"
+			(uuid "c1f3bb45-0f84-5c6f-bbb0-88161d67adc7")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 339.09 92.075 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "619bc7ca-8931-5770-974f-9d316174c89c")
+		(property "Reference" "D117"
+			(at 335.28 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 340.995 93.6625 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 344.17 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 339.09 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 339.09 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 339.09 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2e514b2-aeec-5215-b109-86ff8004f7ad")
+		)
+		(pin "2"
+			(uuid "ea30314b-a562-5616-b162-946d799e75fc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 325.12 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f02f8b1c-ddf0-5c42-9137-77d3bc5a7804")
+		(property "Reference" "D110"
+			(at 321.31 55.245 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 327.025 57.4675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 330.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 325.12 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 325.12 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a52500c2-783e-57c8-8148-c39e4172b226")
+		)
+		(pin "2"
+			(uuid "4168006f-85d8-51eb-a06c-1d00f148e204")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 293.37 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6fcad8a-3e89-554e-9499-beae51e5c6b7")
+		(property "Reference" "K105"
+			(at 290.83 61.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 293.37 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c699cae7-2dea-56fd-963d-760db991a6fc")
+		)
+		(pin "2"
+			(uuid "25c395a2-e420-56e1-969c-27ee85bc006f")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 320.04 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a159320e-1d1c-5cbe-8b36-ca0c6034763e")
+		(property "Reference" "K111"
+			(at 317.5 61.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 320.04 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 320.04 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "731a9691-d5d5-5cb7-bb9f-40b55909bc6f")
+		)
+		(pin "2"
+			(uuid "be5c7848-81a0-544b-a6bf-f4748e0f227c")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 317.5 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f36bb5ee-6090-56b1-ac59-32f1248143d1")
+		(property "Reference" "N105"
+			(at 320.675 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.2mm"
+			(at 320.675 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:MAC8_TH0816-XX-M2-NPTHhole"
+			(at 317.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "N105")
+					(unit 1)
+				)
+			)
+			(project "body"
+				(path "/343226b5-a3a9-4fb6-9e9d-34c52018e75a"
+					(reference "N5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 338.455 67.945 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "88ed5646-f627-55f9-a1e1-e11097b458b8")
+		(property "Reference" "D115"
+			(at 334.645 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 340.36 69.5325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 343.535 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 338.455 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 338.455 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 338.455 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "40a58c86-ed5f-5590-b002-e3fface6669b")
+		)
+		(pin "2"
+			(uuid "53237795-3c0a-55cc-bf9c-76bb7d0c91ba")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 73.025 120.015 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2f24d418-1ef1-50aa-bd83-8e725fd7730f")
+		(property "Reference" "#PWR125"
+			(at 73.025 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 73.025 114.935 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.025 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.025 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 73.025 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "080ef21f-0852-58d5-8789-00d568b52455")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR125")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 311.785 67.945 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cba450be-7713-535e-a62f-c92da55e886b")
+		(property "Reference" "D108"
+			(at 307.975 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 313.69 69.5325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 316.865 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.785 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 311.785 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 311.785 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee7047c4-e65f-55d6-a161-bfda628b5e75")
+		)
+		(pin "2"
+			(uuid "5f16ad63-c748-5422-8441-e2e44e229349")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Paikorea:RP2040_Zero")
+		(at 127 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "7ba66a37-9550-5a04-81e0-16f18923bd10")
+		(property "Reference" "U102"
+			(at 142.24 129.4383 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RP2040-Zero"
+			(at 140.97 118.745 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:RP2040-Zero-smd"
+			(at 150.495 137.795 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.waveshare.com/wiki/RP2040-Zero"
+			(at 134.62 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 127 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd2a0a0c-d557-5c95-b5cf-12e748ebe424")
+		)
+		(pin "10"
+			(uuid "1ca16cfa-b5a4-5c20-814b-4d8334a7a7a9")
+		)
+		(pin "11"
+			(uuid "cda3ef34-b312-5c90-96e2-17ab6a54d13e")
+		)
+		(pin "12"
+			(uuid "a4e13516-e545-5c53-a0ad-0c065dc7afd4")
+		)
+		(pin "13"
+			(uuid "c33002fa-d872-5d96-b33a-e54bb4abfe7c")
+		)
+		(pin "14"
+			(uuid "a7f9685a-b880-51d2-96ea-fc165e3e4b93")
+		)
+		(pin "15"
+			(uuid "fd08cc6c-6d7a-571e-a83a-bca66c6e0745")
+		)
+		(pin "16"
+			(uuid "224b2c6d-0bef-5ae2-9249-90b16c77092d")
+		)
+		(pin "17"
+			(uuid "275c2171-3e2c-595f-a63c-522ac98dc639")
+		)
+		(pin "18"
+			(uuid "79eb0b94-c61a-5e12-99a2-782066d6496e")
+		)
+		(pin "19"
+			(uuid "8de12813-34e5-5ca8-a913-c1d6c2c46fc5")
+		)
+		(pin "2"
+			(uuid "cb8c32b8-3099-5cae-8c59-6954d1185d7a")
+		)
+		(pin "20"
+			(uuid "4c30b967-a9e6-51ba-8e35-79d9de853d33")
+		)
+		(pin "21"
+			(uuid "15ec2b4e-c1ed-595b-a694-ddb4e1a5d3f2")
+		)
+		(pin "23"
+			(uuid "268b52d1-a2aa-57e0-bb1e-c0b5b4aa5895")
+		)
+		(pin "22"
+			(uuid "9e7c26cb-96fa-5cec-8c6c-5eb2731ddddc")
+		)
+		(pin "3"
+			(uuid "18ff62df-7f7c-5405-8a97-22a3578a396b")
+		)
+		(pin "4"
+			(uuid "93755d78-1486-595b-bbed-1624fc61bd6d")
+		)
+		(pin "5"
+			(uuid "1e45bb42-49da-52cf-a76f-7ffccb1c289c")
+		)
+		(pin "6"
+			(uuid "977638fc-b415-59e4-96a5-754a6b40dd41")
+		)
+		(pin "7"
+			(uuid "86cdbba4-12a4-5ef2-a973-6c184889a4db")
+		)
+		(pin "8"
+			(uuid "6e51ac76-2d88-50d5-9333-454d54713dc2")
+		)
+		(pin "9"
+			(uuid "a58b294b-1504-5075-8374-3e79f6a9f5fc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "U102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 293.37 52.705 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8ee5507e-d2d3-5e39-a20a-8ba8b1785b10")
+		(property "Reference" "K104"
+			(at 290.83 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 293.37 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 293.37 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "96a9296a-dd07-5484-8844-86ce69517bbd")
+		)
+		(pin "2"
+			(uuid "4660b1cc-a72b-5099-8b84-1001c5670559")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 333.375 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "001d526d-0a08-5db0-8bee-1c5529e3b207")
+		(property "Reference" "K115"
+			(at 330.835 61.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 333.375 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 333.375 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 333.375 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 333.375 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b7bd257a-0937-5f4c-a11b-cfc2ef35fd63")
+		)
+		(pin "2"
+			(uuid "4c9b5ae5-7692-5868-8625-8aef0ef6dd04")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 334.01 88.9 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6e0b842f-771b-57c8-a08e-887ad0c55d0c")
+		(property "Reference" "K117"
+			(at 331.47 85.725 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 334.01 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 334.01 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 334.01 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 334.01 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "054906c4-f2dc-5025-8fc0-39c2cf44bb55")
+		)
+		(pin "2"
+			(uuid "4b987dfe-68de-5104-87f3-e24e95ed547d")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 298.45 67.945 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "96fd3b99-49a6-51f9-bbbd-534bbd9e7d0a")
+		(property "Reference" "D105"
+			(at 294.64 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 300.355 69.5325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 303.53 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 298.45 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "25482d58-5c36-5ac7-b5d9-b911c196ec30")
+		)
+		(pin "2"
+			(uuid "b507473a-94ce-5a72-893f-cbefa5c09117")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 304.165 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d8bfcf47-d4ae-54af-8bda-a04f83ee92f8")
+		(property "Reference" "N101"
+			(at 307.34 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.2mm"
+			(at 307.34 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:MAC8_TH0816-XX-M2-NPTHhole"
+			(at 304.165 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.165 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.165 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "N101")
+					(unit 1)
+				)
+			)
+			(project "body"
+				(path "/343226b5-a3a9-4fb6-9e9d-34c52018e75a"
+					(reference "N1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Paikorea:PJ-320D")
+		(at 224.79 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "dac2111a-e399-532f-803a-c8a852bd0a9a")
+		(property "Reference" "J101"
+			(at 222.38 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "AudioJack3"
+			(at 222.38 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:AUDIO-SMD_PJ-320D-1"
+			(at 224.79 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+			(at 224.79 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+			(at 224.79 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "SHOU HAN(首韩)"
+			(at 224.79 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PJ-320D"
+			(at 224.79 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C431535"
+			(at 224.79 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4f3f020e-757f-55e0-bdce-caae09cf7d65")
+		)
+		(pin "1"
+			(uuid "17a2620d-85cc-51f3-8c81-c340265553e6")
+		)
+		(pin "3"
+			(uuid "b0177fbc-24e0-5fb4-a692-bca90316fc84")
+		)
+		(pin "4"
+			(uuid "93756086-a02b-5b65-a653-6c2230e2a0e0")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "J101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 338.455 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09bf8e54-be58-56ce-bb64-e600c2f5b89a")
+		(property "Reference" "D116"
+			(at 334.645 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 340.36 81.5975 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 343.535 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 338.455 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 338.455 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 338.455 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ea4c1667-9195-58bc-8bd1-b88736f4009b")
+		)
+		(pin "2"
+			(uuid "84b8efe0-f86c-5a27-b173-68c11d6d9a94")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 325.12 92.075 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8d9ead84-3bf8-5681-969f-f0ca91247e9b")
+		(property "Reference" "D113"
+			(at 321.31 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 327.025 93.6625 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 330.2 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 325.12 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 325.12 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 325.12 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a16cda9e-f568-53de-8871-e1e3e2845060")
+		)
+		(pin "2"
+			(uuid "6cb2c37d-6a99-5da0-a144-aeb395756f16")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 135.255 120.015 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d906f83-2ca6-512e-be98-e46df24285fd")
+		(property "Reference" "#PWR108"
+			(at 135.255 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 135.255 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 135.255 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.255 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.255 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "94f38508-157a-50cf-9518-c563be4838de")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 75.565 120.015 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cebaa9ad-2c5e-5f03-8c21-151eacaf6881")
+		(property "Reference" "#PWR110"
+			(at 75.565 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 75.565 116.84 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 75.565 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 75.565 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 75.565 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be16b18c-11ed-52f3-bb80-d8cecf32d2cc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 311.785 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "94cefb8e-d238-527d-a792-25c6d81b817c")
+		(property "Reference" "D109"
+			(at 307.975 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 313.69 81.5975 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 316.865 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.785 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 311.785 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 311.785 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "21d279d2-5f64-5aa4-b07b-aba589453fd0")
+		)
+		(pin "2"
+			(uuid "97fcdd2b-d9b5-53f3-a1ee-1a23ddbc7531")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 351.79 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1b845ad4-713c-5816-a4cb-125f24f68cc4")
+		(property "Reference" "D120"
+			(at 347.98 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 353.695 81.5975 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 356.87 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 351.79 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "72b59710-0ea2-5ff2-8457-71552a8907d4")
+		)
+		(pin "2"
+			(uuid "593daf04-53d6-5b64-ae27-c720853e00e3")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Paikorea:RP2040_Zero")
+		(at 67.31 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec0767e3-a78a-5ab0-bcec-03b99875e0f9")
+		(property "Reference" "U101"
+			(at 82.55 129.4383 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "RP2040-Zero"
+			(at 81.28 118.745 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:RP2040-Zero-smd"
+			(at 90.805 137.795 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.waveshare.com/wiki/RP2040-Zero"
+			(at 74.93 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 67.31 135.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ead2d02-d24c-55fe-a5d5-a61d459f4db4")
+		)
+		(pin "10"
+			(uuid "a4dd9d1f-59c9-589f-9b92-33bcde16f3b0")
+		)
+		(pin "11"
+			(uuid "11c928be-910a-5706-953b-0432780dc4a4")
+		)
+		(pin "12"
+			(uuid "ee94ac80-2890-5527-9974-416cbf0451c5")
+		)
+		(pin "13"
+			(uuid "6d89f5d7-3967-5843-85e9-ccb2e6a9aaaf")
+		)
+		(pin "14"
+			(uuid "893dff84-8531-558a-8146-9079403ddf56")
+		)
+		(pin "15"
+			(uuid "63a74f9d-0ba9-5276-8240-59e7c6849ec6")
+		)
+		(pin "16"
+			(uuid "2ae226f9-ce72-5754-bd30-00a233f79dfa")
+		)
+		(pin "17"
+			(uuid "77ffaf1a-953b-5894-bb5c-ec9004ee7c99")
+		)
+		(pin "18"
+			(uuid "2b9d19f8-4ddc-5ed0-85aa-071bebf96572")
+		)
+		(pin "19"
+			(uuid "a1d532ea-cbf3-57ec-bb14-da86fbf92fb7")
+		)
+		(pin "2"
+			(uuid "5dbd9461-2375-519d-bc94-270ce7674dfa")
+		)
+		(pin "20"
+			(uuid "e860e149-d203-5d5c-8d09-ae61f8a770f7")
+		)
+		(pin "21"
+			(uuid "dd1a0890-fe1e-5674-a837-593741039568")
+		)
+		(pin "23"
+			(uuid "ff5f41e2-686c-5b65-aff8-3156db0a33bf")
+		)
+		(pin "22"
+			(uuid "2bee0488-430c-5d1d-b8e2-2b901c2f4f7c")
+		)
+		(pin "3"
+			(uuid "33790d1b-e8b8-5a40-87af-605437a04b11")
+		)
+		(pin "4"
+			(uuid "4aa56776-b8ce-53d1-89db-7a0762fdb658")
+		)
+		(pin "5"
+			(uuid "9c219db9-f1ed-5da6-9d10-5d51f6ec5fff")
+		)
+		(pin "6"
+			(uuid "c5d586f4-2a79-5b5a-a86f-f0060b0e2db4")
+		)
+		(pin "7"
+			(uuid "0e82000c-d677-5d6f-9877-c57994bdf6cf")
+		)
+		(pin "8"
+			(uuid "d826d84c-3fb5-5d9c-a993-e97f26a9d65e")
+		)
+		(pin "9"
+			(uuid "50de31ab-984a-5e4f-8a72-2369d8ba0c26")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "U101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.095 120.015 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29b124b7-d024-5fbb-b8e8-47d0a323eba1")
+		(property "Reference" "#PWR101"
+			(at 125.095 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.095 114.935 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.095 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.095 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.095 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ff975ff-79b9-55eb-95fb-cbc279512ac0")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 132.715 120.015 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21bcbd5c-ab5b-5d70-9981-2bdd658353ed")
+		(property "Reference" "#PWR107"
+			(at 132.715 123.825 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 132.715 114.935 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.715 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.715 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 132.715 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7bde67c8-ccc4-50d3-9748-02e533aa9a07")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x06_Socket")
+		(at 59.69 184.785 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "77c61d66-9935-5364-812f-91f2f21e6c48")
+		(property "Reference" "J103"
+			(at 61.595 184.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS43-201A-S"
+			(at 61.595 187.325 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:Hirose_FH12-6S-0.5SH_1x06-1MP_P0.50mm_Horizontal"
+			(at 59.69 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 184.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bcd8a65d-b025-5ddc-ad1b-ddf86f3dac26")
+		)
+		(pin "2"
+			(uuid "086d0bb0-151d-5c36-95d8-b905409a2201")
+		)
+		(pin "3"
+			(uuid "dadc09cc-167f-5b3d-9f9a-b5527a3c9d20")
+		)
+		(pin "4"
+			(uuid "32341044-4906-5d8c-8b16-64957f0fa8f2")
+		)
+		(pin "5"
+			(uuid "5717fe4f-281f-5caf-b56a-5ecfce505a79")
+		)
+		(pin "6"
+			(uuid "1948b137-184a-5615-94a4-bab91f93a150")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "J103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 232.41 123.19 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb498d35-dde7-52a9-9a39-92835f2e1249")
+		(property "Reference" "#PWR130"
+			(at 238.76 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 235.585 123.19 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42dd19fb-ed14-51e6-93ec-63aee96e3506")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR130")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 54.61 184.785 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e42e3f9d-769c-5119-8948-eacec3f8ee24")
+		(property "Reference" "#PWR106"
+			(at 58.42 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 51.435 184.785 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 184.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 184.785 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5e7cbed-75d7-5949-8176-54675b8fe7b7")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 54.61 187.325 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28fc6d72-d241-5630-ae9f-c668e0584012")
+		(property "Reference" "#PWR109"
+			(at 48.26 187.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 49.53 187.325 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 54.61 187.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 54.61 187.325 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 54.61 187.325 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1be3576b-54c3-583d-ab78-7bca62d7def0")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 351.79 67.945 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d826c099-78b0-509c-9a07-41b141d2c6a3")
+		(property "Reference" "D119"
+			(at 347.98 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 353.695 69.5325 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 356.87 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 67.945 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 351.79 67.945 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b393d1bc-8bdc-5f71-b8f0-472992f98f72")
+		)
+		(pin "2"
+			(uuid "683273e4-f8a1-512c-b0de-034bbe0c7ea8")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D119")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 317.5 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c36330c-1e93-5d97-bd69-dddee2cdfa11")
+		(property "Reference" "N107"
+			(at 320.675 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.2mm"
+			(at 320.675 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:MAC8_TH0816-XX-M2-NPTHhole"
+			(at 317.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "N107")
+					(unit 1)
+				)
+			)
+			(project "body"
+				(path "/343226b5-a3a9-4fb6-9e9d-34c52018e75a"
+					(reference "N6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 346.71 52.705 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f68fc359-7894-5a05-9a46-6483b819161a")
+		(property "Reference" "K118"
+			(at 344.17 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 346.71 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 346.71 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 346.71 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87f613df-dd63-5d0e-aff4-56f2697974b9")
+		)
+		(pin "2"
+			(uuid "c19f5199-4128-52db-9790-6a5da221ad40")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 298.45 80.01 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ba8aad23-e613-51dd-8c58-3270cab1fb47")
+		(property "Reference" "D106"
+			(at 294.64 79.375 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 300.355 81.5975 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 303.53 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 80.01 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 298.45 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "91198f0f-90b7-5404-85ab-e8d3b0441d3a")
+		)
+		(pin "2"
+			(uuid "1edfa418-d124-53b6-a7d1-29c23083f239")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 298.45 92.075 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a1e5e80-a699-59cf-86e4-f792ccbdc228")
+		(property "Reference" "D122"
+			(at 294.64 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 300.355 93.6625 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 303.53 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 298.45 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 298.45 92.075 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 298.45 92.075 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc5ee12d-6f4e-55d5-93ce-ac3d9ea10527")
+		)
+		(pin "2"
+			(uuid "d8a4ea7d-2d92-5141-b279-4162125fcc07")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 304.165 139.065 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3ce0ea2-56d2-5ea6-b3e9-7f39a7488e7e")
+		(property "Reference" "N102"
+			(at 307.34 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.2mm"
+			(at 307.34 140.335 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:MAC8_TH0816-XX-M2-NPTHhole"
+			(at 304.165 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 304.165 139.065 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 304.165 139.065 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "N102")
+					(unit 1)
+				)
+			)
+			(project "body"
+				(path "/343226b5-a3a9-4fb6-9e9d-34c52018e75a"
+					(reference "N2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 306.705 64.77 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fecf105a-0225-5cb2-aa16-74b9c8ea8820")
+		(property "Reference" "K108"
+			(at 304.165 61.595 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 306.705 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 306.705 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.705 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 306.705 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9b37772-9c32-55ce-addf-105afd9596e4")
+		)
+		(pin "2"
+			(uuid "e8d2b1ac-c001-5d1d-b6b5-1f424e50f4ae")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K108")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 65.405 120.015 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "44e6f833-424e-504a-9271-59e397a72df5")
+		(property "Reference" "#PWR123"
+			(at 65.405 113.665 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 65.405 114.935 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 65.405 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 65.405 120.015 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 65.405 120.015 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5c90d82-d84e-50d4-94ac-8b81455462cc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR123")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 232.41 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe16f123-d3d4-5db5-9f2f-02307bc4b945")
+		(property "Reference" "#PWR135"
+			(at 228.6 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 237.49 125.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 232.41 125.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37e6ca59-05a1-5708-9c07-5b8847c9cbe4")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "#PWR135")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 333.375 52.705 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "beca4d9b-7c44-593b-b0e5-c22c821a8649")
+		(property "Reference" "K114"
+			(at 330.835 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 333.375 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 333.375 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 333.375 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 333.375 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d295badf-dc56-5bfc-a332-2ebdbf35e788")
+		)
+		(pin "2"
+			(uuid "8945d320-6ca1-5b99-a17d-e3c4319a2df0")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 182.245 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a93665a8-f171-5614-8480-41acba812e02")
+		(property "Reference" "TRK101"
+			(at 185.42 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS43-201A-S"
+			(at 185.42 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DreaM117er-keebLibrary:Azoteq_TPS43_201A_S"
+			(at 182.245 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.245 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 182.245 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "TRK101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 320.04 76.835 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "49e842d8-0a88-56bf-ae30-1759e493a169")
+		(property "Reference" "K112"
+			(at 317.5 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 320.04 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 320.04 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab6662b2-f214-5139-868e-c99ab773f0c3")
+		)
+		(pin "2"
+			(uuid "05f70fba-bba0-59a0-a75d-7c5512e08487")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DreaM117er_Library:DS_1N4148_SMD")
+		(at 351.79 55.88 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3050f2d7-09fb-59cd-858d-2ff84e50c754")
+		(property "Reference" "D118"
+			(at 347.98 55.245 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1N4148_SMD"
+			(at 353.695 57.4675 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Paikorea:D_SOD-123"
+			(at 356.87 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 351.79 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C81598"
+			(at 351.79 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "276a443b-f8ef-5ed6-a77a-ae628f1a1419")
+		)
+		(pin "2"
+			(uuid "d1404718-5504-5bbe-b29b-c69b9033a7a3")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "D118")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 293.37 76.835 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29266be5-2efe-5401-99d0-77e9a920de7e")
+		(property "Reference" "K106"
+			(at 290.83 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 293.37 79.375 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 293.37 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 71.755 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 293.37 76.835 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57df4589-33c3-5c76-912f-99c1adbfd503")
+		)
+		(pin "2"
+			(uuid "f1f47cef-ed69-5ea5-b1a4-027c80cb45bc")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 320.04 52.705 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4dbc0f6d-1fad-5052-819b-a76bbed3d9e0")
+		(property "Reference" "K110"
+			(at 317.5 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 320.04 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 320.04 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 320.04 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faf3ce2f-909e-5f7d-ae7e-85923c2765dd")
+		)
+		(pin "2"
+			(uuid "701a1694-8d91-57c9-8b10-293977952255")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_Push")
+		(at 306.705 52.705 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e88b4e4-be64-5686-8bfc-4f5a5308c549")
+		(property "Reference" "K107"
+			(at 304.165 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Choc_v1v2"
+			(at 306.705 55.245 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Paikorea:SW_Choc_v1v2_HS_R"
+			(at 306.705 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 306.705 47.625 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 306.705 52.705 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1308f35-10f4-514c-bc66-fb15a5409adb")
+		)
+		(pin "2"
+			(uuid "8e44d2d8-08fb-5595-aa89-850ba8c341d8")
+		)
+		(instances
+			(project "Paikorea"
+				(path "/333bdadb-adb3-42ce-b922-da256c82dda9/f7190e26-3aaa-5dd9-a432-0f5e5e56884a"
+					(reference "K107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
