@@ -89,7 +89,7 @@
 			)
 		)
 	)
-	(text "Right = right-hand half (Right.kicad_sch, refs 1..): U1 RP2040-Zero on the side edge, J4 TRRS, J2 trackpad FFC.\nLeft = left-hand half (Left.kicad_sch, refs +100, nets L_): U101, J104 TRRS, J103 trackpad FFC.\nU2 / J1 (old back-side parts) are kept as DNP, not on board. +5V / +3V3 / GND are shared by name only; the halves are separate copper."
+	(text "Right = right-hand half (Right.kicad_sch, refs 1..): U1 RP2040-Zero on the side edge, J4 USB-C half link, J2 trackpad FFC, diodes on top.\nLeft = left-hand half (Left.kicad_sch, refs +100, nets L_): U101, J104 USB-C half link, J103 trackpad FFC.\nU2 / J1 (old back-side parts) are kept as DNP, not on board. +5V / +3V3 / GND are shared by name only; the halves are separate copper."
 		(exclude_from_sim no)
 		(at 50.8 95.25 0)
 		(effects

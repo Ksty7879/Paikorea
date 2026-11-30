@@ -580,13 +580,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Paikorea:PJ-320D"
+		(symbol "Paikorea:USB_C_Link"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "CN"
+			(property "Reference" "J"
 				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -596,7 +596,7 @@
 					)
 				)
 			)
-			(property "Value" "PJ-320D"
+			(property "Value" "USB_C_Link"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -606,7 +606,7 @@
 					)
 				)
 			)
-			(property "Footprint" "C431535:AUDIO-SMD_PJ-320D-1"
+			(property "Footprint" "Paikorea:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -617,7 +617,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+			(property "Datasheet" "https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -628,7 +628,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "USB-C receptacle used as the half-to-half link: VBUS=+5V, D+/D- = Data, CC/SBU not connected"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -639,7 +639,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "SHOU HAN(首韩)"
+			(property "Manufacturer" "Korean Hroparts Elec"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -650,7 +650,7 @@
 					)
 				)
 			)
-			(property "MPN" "PJ-320D"
+			(property "MPN" "TYPE-C-31-M-12"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -661,7 +661,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C431535"
+			(property "LCSC Part" "C165948"
 				(at 0 -22.86 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -672,88 +672,31 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Audio Connectors"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PJ-320D_0_1"
+			(symbol "USB_C_Link_0_1"
 				(rectangle
-					(start -8.38 0)
-					(end -6.86 -4.57)
+					(start -5.08 5.08)
+					(end 2.54 -7.62)
 					(stroke
-						(width 0)
+						(width 0.254)
 						(type default)
 					)
 					(fill
 						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy -7.62 2.54) (xy -7.62 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy -2.03 -2.54) (xy -2.54 -1.52) (xy -3.05 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -5.08) (xy -3.3 -5.08) (xy -3.81 -4.06) (xy -4.32 -5.08)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.56 0) (xy -0.76 0) (xy -1.27 -1.02) (xy -1.78 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin unspecified line
+			)
+			(symbol "USB_C_Link_1_1"
+				(pin passive line
 					(at 7.62 2.54 180)
 					(length 5.08)
-					(name "1"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "1"
+					(number "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -761,17 +704,18 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 7.62 -5.08 180)
+				(pin passive line
+					(at 7.62 2.54 180)
 					(length 5.08)
-					(name "2"
+					(hide yes)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "2"
+					(number "A12"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -779,17 +723,149 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0.0 180)
+					(length 5.08)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0.0 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0.0 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0.0 180)
+					(length 5.08)
+					(hide yes)
+					(name "VBUS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
 					(at 7.62 -2.54 180)
 					(length 5.08)
-					(name "3"
+					(name "CC/SBU"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "3"
+					(number "A5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -797,17 +873,131 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 7.62 0 180)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
 					(length 5.08)
-					(name "4"
+					(hide yes)
+					(name "CC/SBU"
 						(effects
 							(font
 								(size 1.27 1.27)
 							)
 						)
 					)
-					(number "4"
+					(number "B5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "CC/SBU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 -2.54 180)
+					(length 5.08)
+					(hide yes)
+					(name "CC/SBU"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(name "D+/D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "D+/D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "D+/D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -5.08 180)
+					(length 5.08)
+					(hide yes)
+					(name "D+/D-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3953,7 +4143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Paikorea:PJ-320D")
+		(lib_id "Paikorea:USB_C_Link")
 		(at 224.79 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -3974,7 +4164,7 @@
 				)
 			)
 		)
-		(property "Value" "AudioJack3"
+		(property "Value" "USB-C link"
 			(at 222.38 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3984,7 +4174,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Paikorea:AUDIO-SMD_PJ-320D-1"
+		(property "Footprint" "Paikorea:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 224.79 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -3995,7 +4185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948"
 			(at 224.79 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -4006,7 +4196,7 @@
 				)
 			)
 		)
-		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+		(property "Description" "USB-C receptacle (USB 2.0) as half-to-half link"
 			(at 224.79 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4017,7 +4207,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN(首韩)"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 224.79 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4028,7 +4218,7 @@
 				)
 			)
 		)
-		(property "MPN" "PJ-320D"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 224.79 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4039,7 +4229,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C431535"
+		(property "LCSC Part" "C165948"
 			(at 224.79 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4050,17 +4240,56 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "0e7f8654-c3b7-5cdb-ada2-9178df0b9f5d")
+		(pin "A1"
+			(uuid "0efc13d0-5da0-5391-ac02-264d908f9ac0")
 		)
-		(pin "3"
-			(uuid "5faf3a49-74ec-52d3-a373-bd0d75a9671f")
+		(pin "A12"
+			(uuid "579a0b0e-2b6c-5d2f-8df4-1c286645d7ef")
 		)
-		(pin "4"
-			(uuid "89d00a35-ff52-5a5d-b183-7dda3eb410cc")
+		(pin "B1"
+			(uuid "a06439f6-a6d6-5c80-89d7-7dafd530e778")
 		)
-		(pin "2"
-			(uuid "2d785bcb-f959-5532-9287-cbd7b3508115")
+		(pin "B12"
+			(uuid "8d2e94d3-bf2d-5485-9c59-e53575e15003")
+		)
+		(pin "SH"
+			(uuid "db34d550-3330-5a6b-b674-c38859379176")
+		)
+		(pin "A4"
+			(uuid "d206b25c-548d-56bb-b448-c51460ea4b1e")
+		)
+		(pin "A9"
+			(uuid "549c66fa-2a02-5285-ba97-e8b3c1dc4788")
+		)
+		(pin "B4"
+			(uuid "a7475820-17b3-53e0-8ba7-7c470ae2b11d")
+		)
+		(pin "B9"
+			(uuid "2663c4d6-ec65-5a58-9f88-04a9fd2e2324")
+		)
+		(pin "A5"
+			(uuid "29764aa3-aeb4-58bc-82ac-3fab00da9656")
+		)
+		(pin "B5"
+			(uuid "91fb2ac3-4c4d-5319-844d-2f173e155a5a")
+		)
+		(pin "A8"
+			(uuid "0e94dfeb-d3c9-500c-a300-7bdbaa6c450b")
+		)
+		(pin "B8"
+			(uuid "77066e94-d1dd-58fd-b694-94db578780dd")
+		)
+		(pin "A6"
+			(uuid "7033b9e3-3cc0-59b0-b48c-ec5998ed573d")
+		)
+		(pin "A7"
+			(uuid "34fb424f-2727-5c61-9612-a452cdd2f76c")
+		)
+		(pin "B6"
+			(uuid "04d412f3-115b-5e61-9da6-86d461644def")
+		)
+		(pin "B7"
+			(uuid "5ae4b09b-b60d-5ba8-918e-4acbba75e23d")
 		)
 		(instances
 			(project "Paikorea"
@@ -6058,7 +6287,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Paikorea:PJ-320D")
+		(lib_id "Paikorea:USB_C_Link")
 		(at 224.79 104.14 0)
 		(unit 1)
 		(body_style 1)
@@ -6079,7 +6308,7 @@
 				)
 			)
 		)
-		(property "Value" "AudioJack3"
+		(property "Value" "USB-C link"
 			(at 222.38 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,7 +6318,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Paikorea:AUDIO-SMD_PJ-320D-1"
+		(property "Footprint" "Paikorea:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
 			(at 224.79 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6100,7 +6329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/Audio-Video-Connectors_SHOU-HAN-PJ-320D_C431535.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/Korean_HropartsElec-TYPE_C_31_M12/C165948"
 			(at 224.79 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -6111,7 +6340,7 @@
 				)
 			)
 		)
-		(property "Description" "Audio Jack, 4 Poles (TRRS)"
+		(property "Description" "USB-C receptacle (USB 2.0) as half-to-half link"
 			(at 224.79 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -6122,7 +6351,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "SHOU HAN(首韩)"
+		(property "Manufacturer" "Korean Hroparts Elec"
 			(at 224.79 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -6133,7 +6362,7 @@
 				)
 			)
 		)
-		(property "MPN" "PJ-320D"
+		(property "MPN" "TYPE-C-31-M-12"
 			(at 224.79 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6144,7 +6373,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C431535"
+		(property "LCSC Part" "C165948"
 			(at 224.79 127 0)
 			(hide yes)
 			(show_name no)
@@ -6155,17 +6384,56 @@
 				)
 			)
 		)
-		(pin "2"
-			(uuid "4f3f020e-757f-55e0-bdce-caae09cf7d65")
+		(pin "A1"
+			(uuid "5da02e0b-44a4-5f73-bb33-3041deaba1d5")
 		)
-		(pin "1"
-			(uuid "17a2620d-85cc-51f3-8c81-c340265553e6")
+		(pin "A12"
+			(uuid "cf2ed7b8-2f9e-57f6-90dd-d0cbfecb860d")
 		)
-		(pin "3"
-			(uuid "b0177fbc-24e0-5fb4-a692-bca90316fc84")
+		(pin "B1"
+			(uuid "3e60ff4a-1c0a-5bf7-ab5c-090844b30364")
 		)
-		(pin "4"
-			(uuid "93756086-a02b-5b65-a653-6c2230e2a0e0")
+		(pin "B12"
+			(uuid "00495cd6-4372-56b1-b640-bea115c7879f")
+		)
+		(pin "SH"
+			(uuid "76fc5b5f-2ce9-5d50-bdcd-90b98af32e47")
+		)
+		(pin "A4"
+			(uuid "d09665c0-fdfc-5f23-a36b-fca23d9d864a")
+		)
+		(pin "A9"
+			(uuid "f432f09b-bc14-58c8-b497-b80b3f401806")
+		)
+		(pin "B4"
+			(uuid "e554ae39-5179-51f4-b5bd-fd700432e5eb")
+		)
+		(pin "B9"
+			(uuid "d65172c2-f21f-50c7-9424-ad92d4895846")
+		)
+		(pin "A5"
+			(uuid "df917e6f-f351-5a03-a236-7df232187cbf")
+		)
+		(pin "B5"
+			(uuid "1f36cc3e-9be2-5fad-b68f-97b4a00fab63")
+		)
+		(pin "A8"
+			(uuid "baca7ae2-d2f2-5ced-adcc-7eb7de6e23e2")
+		)
+		(pin "B8"
+			(uuid "49625007-ebd4-5de0-964e-fc23b662d31b")
+		)
+		(pin "A6"
+			(uuid "8cc54a62-d873-5eb7-a71e-891467da9ccb")
+		)
+		(pin "A7"
+			(uuid "85504027-9615-5bce-b714-8ea977b4da9c")
+		)
+		(pin "B6"
+			(uuid "2feaaa40-e51c-52a7-8c01-490537b28caf")
+		)
+		(pin "B7"
+			(uuid "b44712f6-e90b-5a2e-816e-453f729b6dce")
 		)
 		(instances
 			(project "Paikorea"
